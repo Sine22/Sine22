@@ -7,9 +7,10 @@
 
 An end-to-end **banking data science portfolio project** exploring explainable credit risk, probability calibration, portfolio stress testing and model governance.
 
-| Historical held-out benchmark | Result |
+| Verified project evidence | Result |
 | --- | ---: |
 | Public UCI credit-card dataset | 30,000 accounts |
+| Historical held-out evaluation | 4,432 accounts |
 | ROC-AUC | 0.7642 |
 | Brier score | 0.1378 |
 | Local automated tests | 43 passed |
