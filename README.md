@@ -30,3 +30,8 @@ Explore statistics through 30 interactive lectures. Watch a formula take shape i
 
 [Open the course](https://sine22.github.io/statbook-site/) · [Watch variance explained](https://sine22.github.io/statbook-site/#6/film) · [Try a coding lab](https://sine22.github.io/statbook-site/#16/code)
 
+
+
+## [Linear Algebra · Visual lectures](https://sine22.github.io/statbook-site/linear-algebra/)
+
+Explore ten short lessons with animated diagrams, adjustable examples and quizzes. [Transform a grid](https://sine22.github.io/statbook-site/linear-algebra/#4) or [fit a line by least squares](https://sine22.github.io/statbook-site/linear-algebra/#10).
