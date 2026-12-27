@@ -32,6 +32,6 @@ Explore statistics through 30 interactive lectures. Watch a formula take shape i
 
 
 
-## [Linear Algebra · Visual lectures](https://sine22.github.io/statbook-site/linear-algebra/)
+## [Linear Algebra · Visual lectures](https://sine22.github.io/linear-algebra/)
 
-Explore ten short lessons with animated diagrams, adjustable examples and quizzes. [Transform a grid](https://sine22.github.io/statbook-site/linear-algebra/#4) or [fit a line by least squares](https://sine22.github.io/statbook-site/linear-algebra/#10).
+Explore ten short lessons with animated diagrams, adjustable examples and quizzes. [Transform a grid](https://sine22.github.io/linear-algebra/#4) or [fit a line by least squares](https://sine22.github.io/linear-algebra/#10).
