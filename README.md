@@ -1,5 +1,15 @@
 # Sine22
 
+## Grid Pulse · When does electricity demand peak?
+
+![Hourly demand heatmaps, July radar chart and daily curves for AEP and Dayton](pulse.svg)
+
+Across 17,520 hourly readings in 2017, both regions recorded their highest month-and-hour average at **6 PM in July**. AEP averaged 18,703 MW at that hour, 29% above its annual mean. Dayton averaged 2,621 MW, 33% above its own baseline.
+
+[Tableau workbook (draft)](GridPulse.twbx) · [Aggregated data](Grid.csv) · [Source on Kaggle](https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption)
+
+The Python preview includes a radar chart. The workbook contains a heatmap and two line views. Each heatmap cell averages all readings for that month and clock hour, including repeated timestamps. The regional line view weights months equally.
+
 <!-- bankguard-ai-showcase:start -->
 ## Featured project · BankGuard AI
 
@@ -35,3 +45,4 @@ Explore statistics through 30 interactive lectures. Watch a formula take shape i
 ## [Linear Algebra · Visual lectures](https://sine22.github.io/linear-algebra/)
 
 Explore ten short lessons with animated diagrams, adjustable examples and quizzes. [Transform a grid](https://sine22.github.io/linear-algebra/#4) or [fit a line by least squares](https://sine22.github.io/linear-algebra/#10).
+
